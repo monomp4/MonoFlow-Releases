@@ -1,0 +1,34 @@
+{
+ "schema": "mono-flow.feed/1",
+ "generated": "2026-12-12T19:23:48Z",
+ "releases": [
+  {
+   "id": "mono-clicker",
+   "name": "Mono Clicker",
+   "version": "1.0.0-beta.1",
+   "build": 7,
+   "channel": "beta",
+   "os": "windows",
+   "arch": "x64",
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.1/Mono-Clicker-1.0.0-beta.1-windows-x64.zip",
+   "size": 543530,
+   "sha256": "543537faa37966d827e573996eb744f363383733ef2d4ff092a7bfbd86145311",
+   "notes": "Erste öffentliche Freundes-Beta.",
+   "published": "2026-12-12"
+  },
+  {
+   "id": "mono-flow",
+   "name": "Mono Flow",
+   "version": "1.0.0-beta.1",
+   "build": 3,
+   "channel": "beta",
+   "os": "windows",
+   "arch": "x64",
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.1/Mono-Flow-1.0.0-beta.1-windows-x64.zip",
+   "size": 417073,
+   "sha256": "5b7c11a7208cccdbbc36bdaa70b305432221a1f8c25d979bc8acc0622b166290",
+   "notes": "Erste öffentliche Freundes-Beta.",
+   "published": "2026-12-12"
+  }
+ ]
+}
