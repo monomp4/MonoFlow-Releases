@@ -1,0 +1,2 @@
+# Feed und Signatur müssen Byte für Byte erhalten bleiben: keine Zeilenende-Umwandlung
+* -text
