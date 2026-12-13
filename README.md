@@ -6,15 +6,14 @@ Dieses Repository enthält nur die fertigen Release-Dateien und die signierte Up
 
 ## Download (1.0.0 Beta)
 
-**[Mono Flow Setup herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.1/Mono-Flow-Setup-1.0.0-beta.1-x64.exe)** (Windows 10/11, 64 Bit)
+**[Mono Flow Setup herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.2/Mono-Flow-Setup-1.0.0-beta.2-x64.exe)** (Windows 10/11, 64 Bit)
 
 Alle Dateien und frühere Versionen stehen unter [Releases](https://github.com/monomp4/MonoFlow-Releases/releases).
 
 | Datei | Wofür |
 |---|---|
-| `Mono-Flow-Setup-<Version>-x64.exe` | Mono Flow einrichten (empfohlen) |
-| `Mono-Flow-<Version>-windows-x64.zip` | Mono Flow portabel, ohne Einrichtung |
-| `Mono-Clicker-<Version>-windows-x64.zip` | Mono Clicker portabel, ohne Mono Flow |
+| `Mono-Flow-Setup-<Version>-x64.exe` | **Der Download:** Mono Flow einrichten |
+| `Mono-Flow-<Version>-windows-x64.zip`, `Mono-Clicker-<Version>-windows-x64.zip` | Update-Pakete, die Mono Flow selbst lädt und prüft. Kein eigener Download. |
 | `SHA256SUMS.txt`, `*.sha256` | Prüfsummen |
 | `LIESMICH.txt` | Anleitung |
 
@@ -22,7 +21,7 @@ Alle Dateien und frühere Versionen stehen unter [Releases](https://github.com/m
 
 1. Setup herunterladen und starten.
 2. Windows zeigt eventuell „Der Computer wurde durch Windows geschützt“ (siehe unten). Dann **Weitere Informationen → Trotzdem ausführen**.
-3. **Einrichten** wählen. Mono Flow richtet sich für deinen Benutzer ein, ohne Administratorrechte, mit Startmenü-Eintrag.
+3. **Einrichten** wählen (Pflicht). Mono Flow richtet sich für deinen Benutzer ein, ohne Administratorrechte, mit Startmenü-Eintrag und auf Wunsch mit Desktop-Verknüpfung.
 4. In Mono Flow bei Mono Clicker auf **Installieren** klicken.
 
 Updates für Mono Flow und Mono Clicker kommen danach automatisch über Mono Flow. Ein erneuter Download ist nicht nötig.
@@ -38,7 +37,7 @@ Diese Update-Signatur ersetzt kein Windows-Zertifikat.
 Wer sichergehen will, vergleicht die Prüfsumme der heruntergeladenen Datei mit `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\Mono-Flow-Setup-1.0.0-beta.1-x64.exe
+Get-FileHash .\Mono-Flow-Setup-1.0.0-beta.2-x64.exe
 ```
 
 ## Deinstallieren
@@ -55,7 +54,7 @@ Mono Flow zeigt unter „Statistik“, wie oft die Programme insgesamt herunterg
 
 Mono Flow is the Windows launcher for Mono programs: it installs, opens and updates **Mono Clicker**.
 
-[Download the Mono Flow setup](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.1/Mono-Flow-Setup-1.0.0-beta.1-x64.exe), run it and choose **Set up**. No administrator rights are needed.
+[Download the Mono Flow setup](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.2/Mono-Flow-Setup-1.0.0-beta.2-x64.exe), run it and choose **Set up**. No administrator rights are needed.
 
 The programs are not Authenticode code-signed, so Windows SmartScreen may warn: choose “More info → Run anyway”. Updates, however, are accepted only from a list signed with our own key and are checked by SHA-256.
 

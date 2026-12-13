@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.0.0 Beta 2 (`1.0.0-beta.2`) – Dezember 2026
+
+### Mono Flow
+- Neue Symbole für Mono Flow und Mono Clicker. Nach dem Update zeigt Windows auch in Startmenü und Verknüpfungen die neuen Symbole.
+- Desktop-Verknüpfungen: Mono Flow und installierte Programme bekommen auf Wunsch eine Verknüpfung auf dem Desktop (in der Einrichtung abwählbar). Vom Nutzer gelöschte Verknüpfungen werden nicht neu angelegt.
+- Die Einrichtung ist jetzt Pflicht: „Ohne Einrichtung starten“ entfällt. Ist Mono Flow schon eingerichtet, öffnet das Setup einfach die installierte Version.
+- Der Download ist nur noch das Setup. Die ZIP-Dateien sind Update-Pakete, die Mono Flow selbst lädt und prüft.
+- Statistik zeigt alle vier Mono-Produkte; MonoStudio und MonoSounds als „Soon“.
+- Ruhigere Öffnen- und Schließen-Bewegung der Marke.
+- Behoben: seltener Absturz beim Start.
+
+### Mono Clicker
+- Neues Symbol und dezente Bewegung der Marke bei aktivierten Animationen.
+- Klicken, Grenzen und Standardeinstellungen unverändert. Einstellungen bleiben beim Update erhalten.
+
 ## 1.0.0 Beta 1 (`1.0.0-beta.1`) – Dezember 2026
 
 Erste öffentliche Freundes-Beta.

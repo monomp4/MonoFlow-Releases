@@ -1,34 +1,34 @@
 {
  "schema": "mono-flow.feed/1",
- "generated": "2026-12-12T19:23:48Z",
+ "generated": "2026-12-13T00:46:00Z",
  "releases": [
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.0.0-beta.1",
-   "build": 7,
+   "version": "1.0.0-beta.2",
+   "build": 8,
    "channel": "beta",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.1/Mono-Clicker-1.0.0-beta.1-windows-x64.zip",
-   "size": 543530,
-   "sha256": "543537faa37966d827e573996eb744f363383733ef2d4ff092a7bfbd86145311",
-   "notes": "Erste öffentliche Freundes-Beta.",
-   "published": "2026-12-12"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.2/Mono-Clicker-1.0.0-beta.2-windows-x64.zip",
+   "size": 675010,
+   "sha256": "08b7174fcbf29f0e162379405a05159e8b6bd5677402fec577b5df38b49d793b",
+   "notes": "Neue Symbole, Desktop-Verknüpfungen, Einrichtung verpflichtend, Statistik mit vier Produkten.",
+   "published": "2026-12-13"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.0.0-beta.1",
-   "build": 3,
+   "version": "1.0.0-beta.2",
+   "build": 4,
    "channel": "beta",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.1/Mono-Flow-1.0.0-beta.1-windows-x64.zip",
-   "size": 417073,
-   "sha256": "5b7c11a7208cccdbbc36bdaa70b305432221a1f8c25d979bc8acc0622b166290",
-   "notes": "Erste öffentliche Freundes-Beta.",
-   "published": "2026-12-12"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.2/Mono-Flow-1.0.0-beta.2-windows-x64.zip",
+   "size": 554662,
+   "sha256": "a25797a6864e9af85b0b48c32895a75a42b661830a0ac726da153e30a4039c37",
+   "notes": "Neue Symbole, Desktop-Verknüpfungen, Einrichtung verpflichtend, Statistik mit vier Produkten.",
+   "published": "2026-12-13"
   }
  ]
 }
