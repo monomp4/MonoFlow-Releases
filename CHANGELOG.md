@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.0 (`1.0.0`) – Dezember 2026
+
+Erste stabile Version. Mono Clicker hat denselben Funktionsstand wie im Microsoft Store.
+
+### Mono Flow
+- Anwendungen und Statistik zeigen die vollständigen Programmlogos.
+- Das Update-Fenster zeigt das Logo des Programms, das gerade aktualisiert wird.
+
+### Mono Clicker
+- Fenster: Breite 540–578 DIP, kein Maximieren. Auf niedrigen Bildschirmen scrollt der Inhalt unter der Kopfzeile.
+- Die Option „UI-Skalierung“ entfällt; es gilt die Anzeigeskalierung von Windows. Alle anderen Einstellungen bleiben erhalten.
+- Das Logo in Kopfzeile, Animation und Fenstersymbol passt sich dem gewählten Theme an.
+- Klicken, 75-CPS-Grenze und Standardeinstellungen unverändert.
+
+### Beide
+- Nutzungsbedingungen (Freeware) und Copyright in `LIZENZEN.txt`. Systemanforderung: Windows 11, 64 Bit.
+
 ## 1.0.0 Beta 2 (`1.0.0-beta.2`) – Dezember 2026
 
 ### Mono Flow

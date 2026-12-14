@@ -4,9 +4,9 @@ Mono Flow ist der Launcher für Mono-Programme unter Windows. Damit installierst
 
 Dieses Repository enthält nur die fertigen Release-Dateien und die signierte Update-Liste. Der Quellcode ist nicht öffentlich.
 
-## Download (1.0.0 Beta)
+## Download (1.0.0)
 
-**[Mono Flow Setup herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.2/Mono-Flow-Setup-1.0.0-beta.2-x64.exe)** (Windows 10/11, 64 Bit)
+**[Mono Flow Setup herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0/Mono-Flow-Setup-1.0.0-x64.exe)** (Windows 11, 64 Bit)
 
 Alle Dateien und frühere Versionen stehen unter [Releases](https://github.com/monomp4/MonoFlow-Releases/releases).
 
@@ -37,12 +37,16 @@ Diese Update-Signatur ersetzt kein Windows-Zertifikat.
 Wer sichergehen will, vergleicht die Prüfsumme der heruntergeladenen Datei mit `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\Mono-Flow-Setup-1.0.0-beta.2-x64.exe
+Get-FileHash .\Mono-Flow-Setup-1.0.0-x64.exe
 ```
 
 ## Deinstallieren
 
 Windows-Einstellungen → Apps → Installierte Apps → Mono Flow. Mono Clicker lässt sich in Mono Flow über „···“ entfernen.
+
+## Lizenz
+
+Mono Flow und Mono Clicker sind kostenlose, proprietäre Software (Freeware) von Olli Weinschenk: private und gewerbliche Nutzung erlaubt, Verkauf nur mit Zustimmung. Die vollständigen Nutzungsbedingungen und Drittanbieterlizenzen stehen in `LIZENZEN.txt` im jeweiligen Programmordner. Impressum: [monomp4.github.io/mono-clicker](https://monomp4.github.io/mono-clicker/impressum.html).
 
 ## Download-Zahlen
 
@@ -54,8 +58,8 @@ Mono Flow zeigt unter „Statistik“, wie oft die Programme insgesamt herunterg
 
 Mono Flow is the Windows launcher for Mono programs: it installs, opens and updates **Mono Clicker**.
 
-[Download the Mono Flow setup](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0-beta.2/Mono-Flow-Setup-1.0.0-beta.2-x64.exe), run it and choose **Set up**. No administrator rights are needed.
+[Download the Mono Flow setup](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0/Mono-Flow-Setup-1.0.0-x64.exe) (Windows 11, 64-bit), run it and choose **Set up**. No administrator rights are needed.
 
 The programs are not Authenticode code-signed, so Windows SmartScreen may warn: choose “More info → Run anyway”. Updates, however, are accepted only from a list signed with our own key and are checked by SHA-256.
 
-This repository contains release files only; the source code is private.
+Mono Flow and Mono Clicker are free proprietary software (freeware) by Olli Weinschenk; terms of use are in `LIZENZEN.txt`. This repository contains release files only; the source code is private.

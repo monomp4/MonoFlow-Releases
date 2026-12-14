@@ -1,6 +1,6 @@
 {
  "schema": "mono-flow.feed/1",
- "generated": "2026-12-13T00:46:00Z",
+ "generated": "2026-12-14T17:41:31Z",
  "releases": [
   {
    "id": "mono-clicker",
@@ -29,6 +29,34 @@
    "sha256": "a25797a6864e9af85b0b48c32895a75a42b661830a0ac726da153e30a4039c37",
    "notes": "Neue Symbole, Desktop-Verknüpfungen, Einrichtung verpflichtend, Statistik mit vier Produkten.",
    "published": "2026-12-13"
+  },
+  {
+   "id": "mono-clicker",
+   "name": "Mono Clicker",
+   "version": "1.0.0",
+   "build": 17,
+   "channel": "stable",
+   "os": "windows",
+   "arch": "x64",
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0/Mono-Clicker-1.0.0-windows-x64.zip",
+   "size": 1116443,
+   "sha256": "3ee2bb51b755e9060ba6d02f8fa9db9ab15b953857985f908167ce0e1a7c3f80",
+   "notes": "Erste stabile Version von Mono Flow und Mono Clicker.",
+   "published": "2026-12-14"
+  },
+  {
+   "id": "mono-flow",
+   "name": "Mono Flow",
+   "version": "1.0.0",
+   "build": 7,
+   "channel": "stable",
+   "os": "windows",
+   "arch": "x64",
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.0.0/Mono-Flow-1.0.0-windows-x64.zip",
+   "size": 715003,
+   "sha256": "d95bf5b71fcd03524a7798c85ef790ac17463df6a26fe62d27b18c8c7cf67ef6",
+   "notes": "Erste stabile Version von Mono Flow und Mono Clicker.",
+   "published": "2026-12-14"
   }
  ]
 }
