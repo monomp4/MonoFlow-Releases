@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 (`1.1.0`) – Dezember 2026
+
+### Beide
+- Jetzt auch für **Windows 10** (ab Version 2004) und als **32-Bit-Version**. Mono Flow lädt automatisch die passende Fassung.
+- Copyright: Monoo.
+
+### Mono Clicker
+- Performance-Modus ausschalten stellt schöne Animationen (Cinematic+) direkt ein. Eine eigene Wahl bleibt erhalten.
+- Klicken und Standardeinstellungen unverändert.
+
 ## 1.0.0 (`1.0.0`) – Dezember 2026
 
 Erste stabile Version. Mono Clicker hat denselben Funktionsstand wie im Microsoft Store.
