@@ -16,7 +16,7 @@ Alle Dateien und frühere Versionen stehen unter [Releases](https://github.com/m
 |---|---|
 | `Mono-Flow-Setup-<Version>-x64.exe` | **Der Download:** Mono Flow einrichten (64 Bit; `-x86.exe` für 32-Bit-Windows) |
 | `Mono-Flow-<Version>-windows-x64.zip`, `Mono-Clicker-<Version>-windows-x64.zip` (und `-x86.zip`) | Update-Pakete, die Mono Flow selbst lädt und prüft. Kein eigener Download. |
-| `SHA256SUMS.txt`, `*.sha256` | Prüfsummen |
+| `SHA256SUMS.txt` | Prüfsummen aller Dateien |
 | `LIESMICH.txt` | Anleitung |
 
 ## So geht's
