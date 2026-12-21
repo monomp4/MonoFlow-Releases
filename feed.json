@@ -1,6 +1,6 @@
 {
  "schema": "mono-flow.feed/1",
- "generated": "2026-12-20T21:57:49Z",
+ "generated": "2026-12-21T20:28:44Z",
  "releases": [
   {
    "id": "mono-clicker",
@@ -33,58 +33,58 @@
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.1.0",
-   "build": 18,
+   "version": "1.1.1",
+   "build": 19,
    "channel": "stable",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Clicker-1.1.0-windows-x64.zip",
-   "size": 1116631,
-   "sha256": "4f502843817b8d1631bf2c3f4a08ebb858181f9b1e2b1b1fcc9f12f9884c9224",
-   "notes": "Jetzt auch für Windows 10 (ab 2004) und als 32-Bit-Version. Performance-Modus aus stellt Cinematic+ ein.",
-   "published": "2026-12-20"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Clicker-1.1.1-windows-x64.zip",
+   "size": 1116732,
+   "sha256": "b69ceeec978adc4f08b9045e803cb612872de442f1a9d6a4bd8fca5cd8869c7d",
+   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
+   "published": "2026-12-21"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.1.0",
-   "build": 8,
+   "version": "1.1.1",
+   "build": 9,
    "channel": "stable",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Flow-1.1.0-windows-x64.zip",
-   "size": 715008,
-   "sha256": "ad2725f05e9cd1f4f6967ebeac4d9253210c63ad6f093aa129d560bd8ea45d2e",
-   "notes": "Jetzt auch für Windows 10 (ab 2004) und als 32-Bit-Version. Performance-Modus aus stellt Cinematic+ ein.",
-   "published": "2026-12-20"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-1.1.1-windows-x64.zip",
+   "size": 715011,
+   "sha256": "4271364c5a9fff077370bd507ca3c84bbd57249ff4314a0f4139a4a61af5ff6a",
+   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
+   "published": "2026-12-21"
   },
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.1.0",
-   "build": 18,
+   "version": "1.1.1",
+   "build": 19,
    "channel": "stable",
    "os": "windows",
    "arch": "x86",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Clicker-1.1.0-windows-x86.zip",
-   "size": 1089496,
-   "sha256": "aceb0647987f28620dcedcb78c715270bb070111c96aac3545ed6b2701410daa",
-   "notes": "Jetzt auch für Windows 10 (ab 2004) und als 32-Bit-Version. Performance-Modus aus stellt Cinematic+ ein.",
-   "published": "2026-12-20"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Clicker-1.1.1-windows-x86.zip",
+   "size": 1089598,
+   "sha256": "11eeea263cd31877f586af38ab4b36a4e773821c975a3be7cf6497eef4946322",
+   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
+   "published": "2026-12-21"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.1.0",
-   "build": 8,
+   "version": "1.1.1",
+   "build": 9,
    "channel": "stable",
    "os": "windows",
    "arch": "x86",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Flow-1.1.0-windows-x86.zip",
-   "size": 679677,
-   "sha256": "58f53603f6ef05d8a5067d09e141512fc7726c1065860866a61dd8375ec42688",
-   "notes": "Jetzt auch für Windows 10 (ab 2004) und als 32-Bit-Version. Performance-Modus aus stellt Cinematic+ ein.",
-   "published": "2026-12-20"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-1.1.1-windows-x86.zip",
+   "size": 679680,
+   "sha256": "adff677b67f5bb6b1de25d5e3eafcc5a8cc2ff18f5ca30943847d2a1a11fc150",
+   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
+   "published": "2026-12-21"
   }
  ]
 }

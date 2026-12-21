@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (`1.1.1`) – Dezember 2026
+
+### Mono Clicker
+- Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich (Taskleiste, Startmenü, Desktop).
+- Sonst keine Änderung; Mono Flow erscheint mit derselben Version.
+
 ## 1.1.0 (`1.1.0`) – Dezember 2026
 
 ### Beide

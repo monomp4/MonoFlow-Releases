@@ -4,11 +4,11 @@ Mono Flow ist der Launcher für Mono-Programme unter Windows. Damit installierst
 
 Dieses Repository enthält nur die fertigen Release-Dateien und die signierte Update-Liste. Der Quellcode ist nicht öffentlich.
 
-## Download (1.1.0)
+## Download (1.1.1)
 
-**[Mono Flow Setup herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Flow-Setup-1.1.0-x64.exe)** (Windows 10 ab Version 2004 und Windows 11, 64 Bit)
+**[Mono Flow Setup herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-Setup-1.1.1-x64.exe)** (Windows 10 ab Version 2004 und Windows 11, 64 Bit)
 
-Älterer PC mit 32-Bit-Windows? [32-Bit-Version herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Flow-Setup-1.1.0-x86.exe)
+Älterer PC mit 32-Bit-Windows? [32-Bit-Version herunterladen](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-Setup-1.1.1-x86.exe)
 
 Alle Dateien und frühere Versionen stehen unter [Releases](https://github.com/monomp4/MonoFlow-Releases/releases).
 
@@ -39,7 +39,7 @@ Diese Update-Signatur ersetzt kein Windows-Zertifikat.
 Wer sichergehen will, vergleicht die Prüfsumme der heruntergeladenen Datei mit `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\Mono-Flow-Setup-1.1.0-x64.exe
+Get-FileHash .\Mono-Flow-Setup-1.1.1-x64.exe
 ```
 
 ## Deinstallieren
@@ -60,7 +60,7 @@ Mono Flow zeigt unter „Statistik“, wie oft die Programme insgesamt herunterg
 
 Mono Flow is the Windows launcher for Mono programs: it installs, opens and updates **Mono Clicker**.
 
-[Download the Mono Flow setup](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Flow-Setup-1.1.0-x64.exe) (Windows 10 version 2004 or later and Windows 11, 64-bit; [32-bit version](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.0/Mono-Flow-Setup-1.1.0-x86.exe)), run it and choose **Set up**. No administrator rights are needed.
+[Download the Mono Flow setup](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-Setup-1.1.1-x64.exe) (Windows 10 version 2004 or later and Windows 11, 64-bit; [32-bit version](https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-Setup-1.1.1-x86.exe)), run it and choose **Set up**. No administrator rights are needed.
 
 The programs are not Authenticode code-signed, so Windows SmartScreen may warn: choose “More info → Run anyway”. Updates, however, are accepted only from a list signed with our own key and are checked by SHA-256.
 
