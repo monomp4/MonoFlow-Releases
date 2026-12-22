@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.1 (`1.5.1`) – Dezember 2026
+
+### Mono Clicker
+- **Flüssigere Optionen:** Die Seiten gleiten sauber nach links und rechts. Kopfzeile und Tabs bleiben ruhig stehen.
+- **Jederzeit umkehren:** Wechselst du mitten in der Bewegung zurück, läuft sie ohne Sprung weiter.
+- **Gleichmäßigere Animationen** in der ganzen App.
+- Mono Flow erscheint mit derselben Version.
+
 ## 1.5.0 (`1.5.0`) – Dezember 2026
 
 ### Mono Clicker
