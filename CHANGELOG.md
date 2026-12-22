@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.0 (`1.5.0`) – Dezember 2026
+
+### Mono Clicker
+- **Optionen komplett neu:** klare Karten, die ganze Fläche genutzt, Auswahl mit einem Klick.
+- **Zwölf überarbeitete Themes** mit Vorschau, jedes mit eigener Farbwelt. Neu dabei: Aurora.
+- **Neue Fensterknöpfe:** Minimieren und Schließen sind größer und passen zum Theme.
+- **Logo in deiner Farbe:** Es färbt sich mit dem Theme jetzt auch im Startmenü, auf dem Desktop und in der Taskleiste. Eigene Symbole an Verknüpfungen bleiben unangetastet.
+- Mono Flow erscheint mit derselben Version.
+
 ## 1.1.1 (`1.1.1`) – Dezember 2026
 
 ### Mono Clicker

@@ -1,6 +1,6 @@
 {
  "schema": "mono-flow.feed/1",
- "generated": "2026-12-21T20:28:44Z",
+ "generated": "2026-12-22T17:12:17Z",
  "releases": [
   {
    "id": "mono-clicker",
@@ -33,58 +33,58 @@
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.1.1",
-   "build": 19,
+   "version": "1.5.0",
+   "build": 22,
    "channel": "stable",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Clicker-1.1.1-windows-x64.zip",
-   "size": 1116732,
-   "sha256": "b69ceeec978adc4f08b9045e803cb612872de442f1a9d6a4bd8fca5cd8869c7d",
-   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
-   "published": "2026-12-21"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.0/Mono-Clicker-1.5.0-windows-x64.zip",
+   "size": 1212307,
+   "sha256": "7cea0037976fc03bd59d1a0c88ebf3e776dab9eef5c44c0e9a17909b2f6f7c88",
+   "notes": "Optionen komplett neu, zwölf überarbeitete Themes mit Vorschau, neue Fensterknöpfe. Das Logo färbt sich auch auf Desktop und Taskleiste.",
+   "published": "2026-12-22"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.1.1",
-   "build": 9,
+   "version": "1.5.0",
+   "build": 12,
    "channel": "stable",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-1.1.1-windows-x64.zip",
-   "size": 715011,
-   "sha256": "4271364c5a9fff077370bd507ca3c84bbd57249ff4314a0f4139a4a61af5ff6a",
-   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
-   "published": "2026-12-21"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.0/Mono-Flow-1.5.0-windows-x64.zip",
+   "size": 715020,
+   "sha256": "82086a2eb71c9cecda992bfc82f159f655a6df0f90a3f12cd0e5e294019e41ea",
+   "notes": "Optionen komplett neu, zwölf überarbeitete Themes mit Vorschau, neue Fensterknöpfe. Das Logo färbt sich auch auf Desktop und Taskleiste.",
+   "published": "2026-12-22"
   },
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.1.1",
-   "build": 19,
+   "version": "1.5.0",
+   "build": 22,
    "channel": "stable",
    "os": "windows",
    "arch": "x86",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Clicker-1.1.1-windows-x86.zip",
-   "size": 1089598,
-   "sha256": "11eeea263cd31877f586af38ab4b36a4e773821c975a3be7cf6497eef4946322",
-   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
-   "published": "2026-12-21"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.0/Mono-Clicker-1.5.0-windows-x86.zip",
+   "size": 1187071,
+   "sha256": "c9f0447949f23bdea1531db152b8db6de1f519a08abfeaa5c5e10dd42fdda350",
+   "notes": "Optionen komplett neu, zwölf überarbeitete Themes mit Vorschau, neue Fensterknöpfe. Das Logo färbt sich auch auf Desktop und Taskleiste.",
+   "published": "2026-12-22"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.1.1",
-   "build": 9,
+   "version": "1.5.0",
+   "build": 12,
    "channel": "stable",
    "os": "windows",
    "arch": "x86",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.1.1/Mono-Flow-1.1.1-windows-x86.zip",
-   "size": 679680,
-   "sha256": "adff677b67f5bb6b1de25d5e3eafcc5a8cc2ff18f5ca30943847d2a1a11fc150",
-   "notes": "Programmsymbol in Store- und GitHub-Fassung jetzt überall gleich.",
-   "published": "2026-12-21"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.0/Mono-Flow-1.5.0-windows-x86.zip",
+   "size": 679700,
+   "sha256": "641fc631fe6b8cb7aea181033e5b353fa2ab6422cf3651237f3685c4b1eda21c",
+   "notes": "Optionen komplett neu, zwölf überarbeitete Themes mit Vorschau, neue Fensterknöpfe. Das Logo färbt sich auch auf Desktop und Taskleiste.",
+   "published": "2026-12-22"
   }
  ]
 }
