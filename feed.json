@@ -1,6 +1,6 @@
 {
  "schema": "mono-flow.feed/1",
- "generated": "2026-12-22T19:44:27Z",
+ "generated": "2026-12-24T16:05:29Z",
  "releases": [
   {
    "id": "mono-clicker",
@@ -33,58 +33,58 @@
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.5.1",
-   "build": 23,
+   "version": "1.6.0",
+   "build": 24,
    "channel": "stable",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.1/Mono-Clicker-1.5.1-windows-x64.zip",
-   "size": 1214686,
-   "sha256": "639c0dc1cc2247c2cddd1cd0bf997c3f9f5206f8e7700a55629e66abfd800b82",
-   "notes": "Flüssigere Optionen: Seiten gleiten sauber nach links und rechts, Kopfzeile und Tabs bleiben ruhig stehen. Gleichmäßigere Animationen.",
-   "published": "2026-12-22"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.6.0/Mono-Clicker-1.6.0-windows-x64.zip",
+   "size": 1263363,
+   "sha256": "0c271898d3f728894fc9b0b362ed6ec6f137fd88359ee00e0b02c6d8be328f13",
+   "notes": "Klicken in ein bestimmtes Fenster, neues Tastenkürzel-Fenster, acht neue Sprachen.",
+   "published": "2026-12-24"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.5.1",
-   "build": 13,
+   "version": "1.6.0",
+   "build": 14,
    "channel": "stable",
    "os": "windows",
    "arch": "x64",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.1/Mono-Flow-1.5.1-windows-x64.zip",
-   "size": 715020,
-   "sha256": "ccd2c6c3b96a4f92c76cde215f2874f103d2c5cd649c01e0994cccf08e228150",
-   "notes": "Flüssigere Optionen: Seiten gleiten sauber nach links und rechts, Kopfzeile und Tabs bleiben ruhig stehen. Gleichmäßigere Animationen.",
-   "published": "2026-12-22"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.6.0/Mono-Flow-1.6.0-windows-x64.zip",
+   "size": 715267,
+   "sha256": "5811ec4771340bbb398c006974c7323bcb7c4314ae98f7fc60268a7e530be06a",
+   "notes": "Klicken in ein bestimmtes Fenster, neues Tastenkürzel-Fenster, acht neue Sprachen.",
+   "published": "2026-12-24"
   },
   {
    "id": "mono-clicker",
    "name": "Mono Clicker",
-   "version": "1.5.1",
-   "build": 23,
+   "version": "1.6.0",
+   "build": 24,
    "channel": "stable",
    "os": "windows",
    "arch": "x86",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.1/Mono-Clicker-1.5.1-windows-x86.zip",
-   "size": 1188709,
-   "sha256": "83fc00ef785e208464020cff9e723584ae5563a7c96d1ff548bffe7ffc52a266",
-   "notes": "Flüssigere Optionen: Seiten gleiten sauber nach links und rechts, Kopfzeile und Tabs bleiben ruhig stehen. Gleichmäßigere Animationen.",
-   "published": "2026-12-22"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.6.0/Mono-Clicker-1.6.0-windows-x86.zip",
+   "size": 1235702,
+   "sha256": "3b06276153146502d411f54c7bad3dee0ca97f02a338cdd29ff496f02a0e877a",
+   "notes": "Klicken in ein bestimmtes Fenster, neues Tastenkürzel-Fenster, acht neue Sprachen.",
+   "published": "2026-12-24"
   },
   {
    "id": "mono-flow",
    "name": "Mono Flow",
-   "version": "1.5.1",
-   "build": 13,
+   "version": "1.6.0",
+   "build": 14,
    "channel": "stable",
    "os": "windows",
    "arch": "x86",
-   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.5.1/Mono-Flow-1.5.1-windows-x86.zip",
-   "size": 679700,
-   "sha256": "20788bca8103fe5b861de815fc5e8a59787694a62e0b65a1f1248714707748a1",
-   "notes": "Flüssigere Optionen: Seiten gleiten sauber nach links und rechts, Kopfzeile und Tabs bleiben ruhig stehen. Gleichmäßigere Animationen.",
-   "published": "2026-12-22"
+   "url": "https://github.com/monomp4/MonoFlow-Releases/releases/download/v1.6.0/Mono-Flow-1.6.0-windows-x86.zip",
+   "size": 680104,
+   "sha256": "a6bf569281db401a5a2c63978dd4e9f59a18cb3d8f2ce08964db4b2243bf1ca6",
+   "notes": "Klicken in ein bestimmtes Fenster, neues Tastenkürzel-Fenster, acht neue Sprachen.",
+   "published": "2026-12-24"
   }
  ]
 }

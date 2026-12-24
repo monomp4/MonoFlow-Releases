@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.0 (`1.6.0`) – Dezember 2026
+
+### Mono Clicker
+- **Klicken in ein bestimmtes Fenster:** Mono Clicker klickt dort weiter, während du etwas anderes machst, auch wenn das Fenster minimiert ist. Nicht jedes Programm nimmt solche Klicks an, viele Spiele nur im Vordergrund.
+- **Neues Tastenkürzel-Fenster:** größer, klarer, ein Klick zum Ändern.
+- **Acht neue Sprachen:** Französisch, Dänisch, Russisch, Spanisch, Portugiesisch, Ukrainisch, Türkisch und Albanisch.
+- **Einfacher Modus** als Standard. Ohne ihn gibt es vier Animationsstile und zwei Materialien.
+- **Themes** breiten sich beim Wechsel von innen nach außen aus.
+- Mono Flow erscheint mit derselben Version.
+
 ## 1.5.1 (`1.5.1`) – Dezember 2026
 
 ### Mono Clicker
